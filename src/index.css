@@ -1,0 +1,21 @@
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease;
+  margin: 0;
+  min-height: 100vh;
+}
+
+[data-theme="dark"] {
+  --bg: #2a2a2a;
+  --text: #ffffff;
+}
